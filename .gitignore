@@ -1,0 +1,10 @@
+*.o
+*.ppm
+/raytracer
+/raytracer.exe
+/test_vec
+/test_vec.exe
+/test_bvh
+/test_bvh.exe
+/test_render
+/test_render.exe
